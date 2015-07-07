@@ -2,7 +2,7 @@
 
 ## Fixing Pi Problems:
 
-* ### **Changing network names**###
+* ### **Changing network names**
 It is confusing to refer to each raspberry pi by their ip addresses, but all their network names are "raspberrypi". In order to make the raspberry pi naming simpler, the hostname of each pi was set to their respective location in the cluster (0-4 from left to right, 0-2 from bottom to top).
 
 1. sudo nano /etc/hostname
