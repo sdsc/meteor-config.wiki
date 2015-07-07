@@ -1,9 +1,11 @@
 Configuration for network access
 
 
+
 auto lo
 
 iface lo inet loopback
+
 
 
 auto eth0
@@ -19,6 +21,7 @@ netmask 255.255.255.0
 gateway 10.0.0.1
 
 
+
 auto wlan0
 
 allow-hotplug wlan0
@@ -32,6 +35,7 @@ netmask 255.255.255.0
 gateway 10.0.0.1
 
 wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
 
 
 auto wlan1
