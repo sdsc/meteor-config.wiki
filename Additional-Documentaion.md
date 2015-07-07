@@ -16,6 +16,7 @@ It is confusing to refer to each raspberry pi by their ip addresses, but all the
 
 * ### **Keeping the Pi from Sleeping**
 To keep the pi from sleeping and closing the monitors, change the following configuration file:
+
 1. sudo nano /etc/lightdm/lightdm.conf
 2. scroll down to [SeatDefaults]
 3. add xserver-command=X -s 0 dpms (to the line underneath [SeatDefaults])
