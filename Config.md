@@ -21,4 +21,5 @@ auto wlan1
 
 allow-hotplug wlan1
 iface wlan1 inet manual
-wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf> 
+wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+***
