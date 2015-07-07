@@ -1,11 +1,12 @@
 Configuration for network access
 
-
-`auto lo
+auto lo
 iface lo inet loopback
 
 auto eth0
+***
 allow-hotplug eth0
+
 iface eth0 inet static
 address 10.0.0.250
 netmask 255.255.255.0
@@ -22,4 +23,5 @@ auto wlan1
 
 allow-hotplug wlan1
 iface wlan1 inet manual
-wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf `
+wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+***
