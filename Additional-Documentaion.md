@@ -52,5 +52,5 @@ iface wlan1 inet manual
 wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
 
 3. Ctrl-X and Y to save and exit the file
-4. Make sure the ethernet cable from the ethernet switch are connected to port C on the wall and the ethernet cable from meteor are connected to port B on the wall
+4. Make sure the ethernet cable from the ethernet switch are connected to port B on the wall and the ethernet cable from meteor are connected to port C on the wall
 5. Start the sandbox server
