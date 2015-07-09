@@ -29,8 +29,6 @@ To configure the pi for network access in the sandbox server, change the followi
 
 1. sudo nano /etc/network/interfaces
 2. change the code to look like this:
-Configuration for network access
-
 auto lo
 iface lo inet loopback
 
