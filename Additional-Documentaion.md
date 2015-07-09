@@ -22,3 +22,39 @@ To keep the pi from sleeping and closing the monitors, change the following conf
 3. add xserver-command=X -s 0 dpms (to the line underneath [SeatDefaults])
 4. save and exit file with ctrl-X and Y to save
 5. sudo shutdown -r now (reboots the pi)
+
+
+* ### **Network Configuration**
+To configure the pi for network access in the sandbox server, change the following configuration file:
+
+1. sudo nano /etc/network/interfaces
+2. change the code to look like this:
+Configuration for network access
+
+auto lo
+iface lo inet loopback
+
+auto eth0
+allow-hotplug eth0
+
+iface eth0 inet static
+address 10.0.0.250 (Change this address for each pi)
+netmask 255.255.255.0
+gateway 10.0.0.1
+
+auto wlan0
+allow-hotplug wlan0
+iface wlan0 inet static
+address 10.0.0.250 (Change this address for each pi)
+netmask 255.255.255.0
+gateway 10.0.0.1
+wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+auto wlan1
+
+allow-hotplug wlan1
+iface wlan1 inet manual
+wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
+3. Ctrl-X and Y to save and exit the file
+4. Make sure the ethernet cable from the ethernet switch are connected to port C on the wall and the ethernet cable from meteor are connected to port B on the wall
+5. Start the sandbox server
