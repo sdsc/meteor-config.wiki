@@ -37,6 +37,7 @@ iface eth0 inet static
 address 10.0.0.250 (Change this address for each pi)
 netmask 255.255.255.0
 gateway 10.0.0.1
+
 auto wlan0
 allow-hotplug wlan0
 iface wlan0 inet static
@@ -44,6 +45,7 @@ address 10.0.0.250 (Change this address for each pi)
 netmask 255.255.255.0
 gateway 10.0.0.1
 wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
 auto wlan1
 allow-hotplug wlan1
 iface wlan1 inet manual
